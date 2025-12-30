@@ -1,0 +1,12 @@
+{
+  "name": "smartedu-root",
+  "version": "1.0.0",
+  "description": "Root configuration for SmartEdu on Replit",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install",
+    "start": "concurrently \"cd server && node index.js\" \"cd client && npm run dev -- --host\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
